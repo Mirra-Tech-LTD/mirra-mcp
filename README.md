@@ -1,4 +1,6 @@
 # Mirra MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mirra-tech-ltd-mirra-mcp-fdca4093/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mirra-tech-ltd-mirra-mcp-fdca4093)
+
 
 Check and improve your website from your AI assistant. Ask Claude, ChatGPT, Cursor, n8n or any MCP client *"what's new on my site?"* and it reads your [Mirra](https://mirra.page) reports: page speed, SEO issues, AI search visibility, security, A/B test results and the fixes waiting for your OK. With your permission it can also approve fixes, start tests and make redesigns.
 
