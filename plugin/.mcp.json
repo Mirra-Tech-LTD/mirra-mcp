@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mirra": {
+      "type": "http",
+      "url": "https://app.mirra.page/api/mcp"
+    }
+  }
+}

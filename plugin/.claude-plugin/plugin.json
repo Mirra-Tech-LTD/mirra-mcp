@@ -1,0 +1,25 @@
+{
+  "name": "mirra",
+  "displayName": "Mirra",
+  "version": "0.5.0",
+  "description": "Check and improve a website from a chat: speed, SEO, AI search visibility, security, A/B tests and social posts. See what's new each day and approve fixes one by one.",
+  "author": {
+    "name": "Mirra",
+    "email": "hello@mirratech.co",
+    "url": "https://mirra.page"
+  },
+  "homepage": "https://mirra.page/docs/assistants/mcp",
+  "keywords": [
+    "website",
+    "seo",
+    "ai search",
+    "page speed",
+    "security",
+    "a/b testing",
+    "social media"
+  ],
+  "repository": "https://github.com/Mirra-Tech-LTD/mirra-mcp",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mirra.page/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

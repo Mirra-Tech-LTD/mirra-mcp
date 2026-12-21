@@ -1,0 +1,12 @@
+{
+  "name": "mirra",
+  "description": "Mirra's plugin for Claude Code.",
+  "owner": { "name": "Mirra", "url": "https://app.mirra.page" },
+  "plugins": [
+    {
+      "name": "mirra",
+      "source": "./",
+      "description": "Audit your site, redesign a page and run your social media from Claude Code (the Mirra MCP server plus the mirra-start, mirra-daily, mirra-transform and mirra-socials skills)."
+    }
+  ]
+}
