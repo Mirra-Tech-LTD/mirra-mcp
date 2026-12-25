@@ -4,7 +4,7 @@ Check and improve your website from your AI assistant. Ask Claude, ChatGPT, Curs
 
 - **Endpoint:** `https://app.mirra.page/api/mcp` (remote, Streamable HTTP)
 - **Sign-in:** OAuth 2.1 with your Mirra account. You pick the workspace and whether the assistant may make changes. Nothing to install, no API key to paste.
-- **Free to start:** speed and security checks work on any public site without a plan, and the free plans cover one site per product. Paid plans raise the limits.
+- **Free to start:** speed and security checks work on any public site without a plan, and the Free plan covers three sites per workspace in every product. Paid plans raise the limits.
 - **Registry:** `page.mirra/mirra` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=page.mirra).
 
 ## Example
